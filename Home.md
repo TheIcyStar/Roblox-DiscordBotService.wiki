@@ -5,6 +5,7 @@ Here's an example JSON response of a plain message that you would send to the bo
 `{
 	"key": "API_KEY",
 	"messageType": "plaintext",
+	"channel": "botspam",
 	"message": {
 		"text": "Hello world!"
 	}
@@ -16,11 +17,13 @@ If you want to get fancy, you can use a different message type. This can be expa
 `{
 	"key": "API_KEY",
 	"messageType": "playerProfile",
+	"channel": "feedbackLogs",
 	"message": {
 		"title": "Crossroads feedback"
 		"text": "Game's real good but there's not enough fish in it. Something something Text Here"
 		"playerName": "OnlyTwentyCharacters"
 		"playerId": 28969907
+		
 	}
 }`
 
