@@ -10,6 +10,7 @@ Here's an example JSON response of a plain message that you would send to the bo
 		"text": "Hio!"
 	}
 }`
+
 ![image of test message](https://i.imgur.com/3xpqSPG.png)
 
 If you want to get fancy, you can use a different message type. This can be expanded with the bot's code, but there's a default that lets you have a bit more formatting.
