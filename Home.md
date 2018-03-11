@@ -19,7 +19,6 @@ If you want to get fancy, you can use a different message type. This can be expa
 		"text": "Game's real good but there's not enough fish in it. Something something Text Here"
 		"playerName": "OnlyTwentyCharacters"
 		"playerId": 28969907
-		
 	}
 }`
 <IMAGE EXAMPLE OF THIS>
