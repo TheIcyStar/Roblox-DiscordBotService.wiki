@@ -19,13 +19,12 @@ If you want to get fancy, you can use a different message type. This can be expa
 	"messageType": "playerProfile",
 	"channel": "feedbackLogs",
 	"message": {
-		"title": "Crossroads feedback"
-		"text": "Game's real good but there's not enough fish in it. Something something Text Here"
-		"playerName": "OnlyTwentyCharacters"
+		"text": "Game's real good but there's not enough fish in it. Something something Text Here",
+		"playerName": "OnlyTwentyCharacters",
 		"playerId": 28969907
 		
 	}
 }`
+![image example of result](https://i.imgur.com/W1lg7TP.png)
 
-<IMAGE EXAMPLE OF THIS>
 The player profile image is fetched from roblox with the playerId. Make sure that this is correct.
