@@ -23,5 +23,6 @@ If you want to get fancy, you can use a different message type. This can be expa
 		
 	}
 }`
+
 <IMAGE EXAMPLE OF THIS>
 The player profile image is fetched from roblox with the `playerId`. Make sure that this is correct.
