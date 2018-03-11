@@ -28,3 +28,28 @@ If you want to get fancy, you can use a different message type. This can be expa
 ![image example of result](https://i.imgur.com/W1lg7TP.png)
 
 The player profile image is fetched from roblox with the playerId. Make sure that this is correct.
+
+## Variables
+**Key**: api key used by your scripts
+
+**messageType**: either "plaintext" or "playerProfile". See the section below for the message object
+
+**channel**: the name of the channel you would like to have the feedback go to
+
+
+
+## the Message object
+
+### _plaintext_
+A simple message to a channel
+
+**text**: the text of the message
+
+### _playerProfile_
+A formatted message with a player thumbnail, a player id, and a place for text.
+
+**text**: the text of the message
+
+**playerName**: the name of the player
+
+**playerId**: the ID of the player to use the thumbnail for. Must be a valid id.
