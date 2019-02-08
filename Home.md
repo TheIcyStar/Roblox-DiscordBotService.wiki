@@ -37,6 +37,8 @@ The player profile image is fetched from roblox with the playerId. Make sure tha
 
 **channel**: the name of the channel you would like to have the feedback go to
 
+**waitForPictureReady**: a special property that tells the bot to wait for roblox.com to generate a profile picture before posting the message. _(Only necessary if you are using the PlayerProfile image type.)_
+
 
 
 ## the Message object
@@ -48,8 +50,6 @@ A simple message to a channel
 
 ### _playerProfile_
 A formatted message with a player thumbnail, a player id, and a place for text.
-
-**waitForPictureReady**: a special property that tells the bot to wait for roblox.com to generate a profile picture before posting the message.
 
 **text**: the text of the message
 
