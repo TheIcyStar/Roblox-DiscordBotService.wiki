@@ -19,6 +19,7 @@ If you want to get fancy, you can use a different message type. This can be expa
 	"key": "API_KEY",
 	"messageType": "playerProfile",
 	"channel": "feedbackLogs",
+	"waitForPictureReady": true,
 	"message": {
 		"text": "Game's real good but there's not enough fish in it. Something something Text Here",
 		"playerName": "OnlyTwentyCharacters",
@@ -47,6 +48,8 @@ A simple message to a channel
 
 ### _playerProfile_
 A formatted message with a player thumbnail, a player id, and a place for text.
+
+**waitForPictureReady**: a special property that tells the bot to wait for roblox.com to generate a profile picture before posting the message.
 
 **text**: the text of the message
 
